@@ -1,0 +1,4 @@
+body{font-family:Arial;margin:0;background:#111;color:#fff}header{background:#ff7a00;padding:20px;text-align:center}
+.card{background:#222;margin:15px;padding:15px;border-radius:10px}
+button{padding:8px 12px;margin:5px;border:none;background:#ff7a00;color:#fff;border-radius:6px}
+.checkout{padding:15px}.checkout input,.checkout textarea{width:100%;margin:8px 0;padding:10px}
